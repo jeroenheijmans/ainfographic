@@ -29,7 +29,7 @@ User may have http://localhost:3000 already open for you to reuse.
 
 The data is meant to be "most recent state".
 Your training data might lag behind, so when you strongly feel you see a data mistake: check with the human operator.
-For example: SpaceX and XAI have merged into SpaceXAI by now.
+For example: SpaceX and XAI have merged into SpaceXAI by now, later renamed to SpaceXSI.
 
 ## Cache busting
 
